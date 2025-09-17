@@ -1,0 +1,6 @@
+print("Ism-Anvar")
+print(25+26)
+print("Islom" , "yaxshi" , "bola" , sep="$$$")
+print("Anvar 50 coin \noldi")
+print("Islom"  "yaxshi"  "bola" , end=" ")
+print("Islom")
